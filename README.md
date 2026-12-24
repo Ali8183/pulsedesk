@@ -1,4 +1,10 @@
-# PulseDesk ⚡
+# PulseDesk
+
+Follow a customer support ticket from its first report to closure in Ruby on Rails. [Open the live demo](https://pulsedesk-8tji.onrender.com/) or inspect the [ticket model](app/models/ticket.rb).
+
+![PulseDesk](https://raw.githubusercontent.com/Ali8183/Ali8183/main/assets/pulsedesk.gif)
+
+*Illustrated example using the allowed ticket transitions.*
 
 ![CI Status](https://github.com/Ali8183/pulsedesk/actions/workflows/ci.yml/badge.svg)
 ![Ruby Version](https://img.shields.io/badge/Ruby-3.3.12-red.svg)
